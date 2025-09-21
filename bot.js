@@ -13,8 +13,7 @@ const client = new Client({
 const inviteLink =
   "https://discord.com/oauth2/authorize?client_id=1419374410170896477&permissions=402729984&integration_type=0&scope=bot";
 
-const TOKEN =
-  "MTQxOTM3NDQxMDE3MDg5NjQ3Nw.G4enca.-cJecFkgQeYIytiP9ukNFXKu4RU2G4awa6Od7k";
+const TOKEN = process.env.TOKEN;
 const NEWCOMER_ROLE = "newcomer";
 const NEWCOMER_CHANNEL = "newcomers";
 
