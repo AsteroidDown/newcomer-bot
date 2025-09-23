@@ -86,6 +86,9 @@ async function promote(member) {
   }
 }
 
-console.log('Bot Token:', TOKEN);
+client.on('clientReady', async () => {
+  console.log('Bot connected!');
+  console.log('Listening for updates...')
+});
 
 client.login(TOKEN);
