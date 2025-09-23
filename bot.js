@@ -1,4 +1,7 @@
 import { Client, GatewayIntentBits, Partials } from "discord.js";
+import dotenv from 'dotenv';
+
+dotenv.config();
 
 const client = new Client({
   intents: [
@@ -82,5 +85,7 @@ async function promote(member) {
     }
   }
 }
+
+console.log('Bot Token:', TOKEN);
 
 client.login(TOKEN);

@@ -1,1 +1,21 @@
-node_modules
+# Node modules
+node_modules/
+
+# Environment variables
+.env
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Optional: VSCode settings (if you're using VSCode)
+.vscode/
+
+# Optional: Build artifacts
+dist/
+build/
